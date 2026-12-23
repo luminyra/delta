@@ -1,3 +1,5 @@
+<img align="right" src="https://images.luminyra.dev/luminyra/github/delta/logo-v5.webp" alt="A triangular patch stitched to teal cloth." width="96" height="96">
+
 # delta
 
 [![Go Reference](https://pkg.go.dev/badge/github.com/luminyra/delta.svg)](https://pkg.go.dev/github.com/luminyra/delta)
@@ -12,6 +14,8 @@ delta works with the difference between two values. It applies the patch a clien
 - **Both standard formats.** JSON Merge Patch (RFC 7396) and JSON Patch (RFC 6902) with JSON Pointer (RFC 6901), to apply and to create. `CreateMerge` reports the changes a merge patch cannot express instead of returning a wrong patch.
 - **Exact and strict.** Numbers keep their digits and are compared by exact value, so 9007199254740993 stays itself. Objects that repeat a member are refused.
 - **Made for untrusted input.** Size, depth and number of operations are bounded, and copy operations share memory, so a small patch cannot blow up a document.
+
+<p align="center"><img src="https://images.luminyra.dev/luminyra/github/delta/cover.webp" alt="A needle and spool sit beside a triangular patch stitched onto teal fabric." width="640"></p>
 
 ## Contents
 
@@ -103,6 +107,8 @@ Ann
 ```
 
 `updated := profile` is a shallow copy, and that is enough: `Merge` replaces the pointers, maps and slices it changes with copies, so `profile` still holds the old address.
+
+<a href="https://images.luminyra.dev/luminyra/github/delta/demo.webp"><img src="https://images.luminyra.dev/luminyra/github/delta/demo.webp" alt="The first patch clears Annie and changes Oslo to Bergen. The next patch requests a forbidden role change, so the name stays Ann." width="960"></a>
 
 ## Common tasks
 

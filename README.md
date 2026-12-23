@@ -38,10 +38,10 @@ Two established libraries cover parts of this. [evanphx/json-patch](https://gith
 ## Install
 
 ```sh
-go get github.com/luminyra/delta@main
+go get github.com/luminyra/delta
 ```
 
-There is no tagged version yet, hence `@main`; the API may still change. Requires Go 1.27 or later. delta imports only the standard library.
+Requires Go 1.27 or later. delta imports only the standard library.
 
 ## Getting started
 

@@ -6,6 +6,10 @@ project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [0.1.0] - 2026-12-23
+
+Released as `v0.1.0`.
+
 ### Added
 
 - `ApplyMerge` and `CreateMerge` apply and create JSON Merge Patches (RFC 7396). `CreateMerge` fails with `ErrNull` and the path when the change needs a member set to null, which the format cannot express.

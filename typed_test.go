@@ -270,6 +270,7 @@ func TestMergeUnusableTypes(t *testing.T) {
 
 // Merging into a struct must agree with merging into its JSON.
 func TestMergeAgainstApplyMerge(t *testing.T) {
+	t.Parallel()
 	type leaf struct {
 		A jsontext.Value `json:"a,omitzero"`
 	}

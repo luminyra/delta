@@ -321,6 +321,7 @@ func TestCopyBomb(t *testing.T) {
 // Copying a large value over the same place does not grow the document, so
 // only sharing keeps it cheap.
 func TestCopyIsShared(t *testing.T) {
+	t.Parallel()
 	big := `{"a":[` + strings.Repeat("0,", 200_000) + `0]}`
 	var p Patch
 	for range 500 {
@@ -341,6 +342,7 @@ func TestCopyIsShared(t *testing.T) {
 }
 
 func TestApplyAgainstReference(t *testing.T) {
+	t.Parallel()
 	r := rand.New(rand.NewPCG(1, 2))
 	applied := 0
 	for i := range 10_000 {
@@ -406,6 +408,7 @@ func checkSizes(t *testing.T, p Patch, doc string) {
 }
 
 func TestLargeObject(t *testing.T) {
+	t.Parallel()
 	var b strings.Builder
 	b.WriteString(`{"x":0`)
 	for i := range 500 {
@@ -558,6 +561,7 @@ func TestAlignIsLongest(t *testing.T) {
 }
 
 func TestCreateRoundTrip(t *testing.T) {
+	t.Parallel()
 	r := rand.New(rand.NewPCG(7, 8))
 	merged := 0
 	for range 10_000 {

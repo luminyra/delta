@@ -411,6 +411,7 @@ func TestSummarizeInvalidUTF8(t *testing.T) {
 // The summary of two documents held in any must agree with whether they are
 // equal, and each change must hold the values found at its path.
 func TestSummarizeAgainstReference(t *testing.T) {
+	t.Parallel()
 	type T struct{ V jsontext.Value }
 	r := newRand(11)
 	for range 10_000 {

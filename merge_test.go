@@ -47,6 +47,7 @@ func TestApplyMerge(t *testing.T) {
 }
 
 func TestApplyMergeAgainstReference(t *testing.T) {
+	t.Parallel()
 	r := rand.New(rand.NewPCG(9, 10))
 	for range 30_000 {
 		doc, patch := genJSON(r, 4), genJSON(r, 4)
